@@ -1,0 +1,9 @@
+config.json
+.orch-pid
+.orch-away
+.orch-events
+.orch-snooze
+orchestrator.log
+__pycache__/
+*.pyc
+.env
